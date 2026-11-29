@@ -1,0 +1,82 @@
+{
+  "topojsBrand": {
+    "menu": "Brands",
+    "title": "Brands",
+    "subtitle": "Assign a brand to each product from its page.",
+    "search": "Search brands",
+    "create": "Create brand",
+    "edit": "Edit brand",
+    "empty": "No brands yet.",
+    "noResults": "No brands match your search.",
+    "columns": {
+      "logo": "Logo",
+      "title": "Title",
+      "handle": "Handle",
+      "description": "Description"
+    },
+    "fields": {
+      "title": "Title",
+      "handle": "Handle",
+      "handleHint": "Used in the brand's URL. Leave empty to generate it from the title.",
+      "description": "Description",
+      "descriptionHint": "Translate it in Settings > Translations.",
+      "logo": "Logo",
+      "logoUpload": "Upload logo",
+      "logoReplace": "Replace",
+      "logoRemove": "Remove"
+    },
+    "deletePrompt": {
+      "title": "Delete {{title}}?",
+      "description": "Its products stay, without a brand.",
+      "confirm": "Delete",
+      "cancel": "Cancel"
+    },
+    "toast": {
+      "saved": "Brand saved",
+      "deleted": "Brand deleted",
+      "uploadFailed": "The logo could not be uploaded: {{message}}",
+      "saveFailed": "The brand could not be saved: {{message}}",
+      "deleteFailed": "The brand could not be deleted: {{message}}",
+      "loadFailed": "Brands could not be loaded: {{message}}"
+    },
+    "actions": {
+      "save": "Save",
+      "cancel": "Cancel"
+    },
+    "widget": {
+      "title": "Brand",
+      "none": "No brand",
+      "save": "Save",
+      "saved": "Product brand saved",
+      "manage": "Manage brands"
+    },
+    "errors": {
+      "titleRequired": "Enter a title.",
+      "handle": "Use only lowercase letters, numbers and hyphens."
+    },
+    "products": {
+      "heading": "Products",
+      "empty": "There are no products in the brand.",
+      "noResults": "No products match your search.",
+      "search": "Search products",
+      "selected_one": "{{count}} selected",
+      "selected_other": "{{count}} selected",
+      "remove": {
+        "title": "Remove products?",
+        "confirmation_one": "{{count}} product will be left without a brand.",
+        "confirmation_other": "{{count}} products will be left without a brand.",
+        "successToast_one": "{{count}} product removed",
+        "successToast_other": "{{count}} products removed"
+      },
+      "add": {
+        "successToast_one": "{{count}} product added",
+        "successToast_other": "{{count}} products added",
+        "disabledTooltip": "Already in this brand",
+        "movesHint": "A product can only have one brand: products with another brand move to this one."
+      },
+      "columns": {
+        "brand": "Brand"
+      }
+    }
+  }
+}

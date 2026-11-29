@@ -1,0 +1,82 @@
+{
+  "topojsBrand": {
+    "menu": "Marcas",
+    "title": "Marcas",
+    "subtitle": "Asigna una marca a cada producto desde su ficha.",
+    "search": "Buscar marcas",
+    "create": "Crear marca",
+    "edit": "Editar marca",
+    "empty": "Todavía no hay marcas.",
+    "noResults": "Ninguna marca coincide con la búsqueda.",
+    "columns": {
+      "logo": "Logo",
+      "title": "Título",
+      "handle": "Handle",
+      "description": "Descripción"
+    },
+    "fields": {
+      "title": "Título",
+      "handle": "Handle",
+      "handleHint": "Se usa en la URL de la marca. Déjalo vacío para generarlo a partir del título.",
+      "description": "Descripción",
+      "descriptionHint": "Tradúcela en Ajustes > Traducciones.",
+      "logo": "Logo",
+      "logoUpload": "Subir logo",
+      "logoReplace": "Cambiar",
+      "logoRemove": "Quitar"
+    },
+    "deletePrompt": {
+      "title": "¿Eliminar {{title}}?",
+      "description": "Sus productos se mantienen, sin marca.",
+      "confirm": "Eliminar",
+      "cancel": "Cancelar"
+    },
+    "toast": {
+      "saved": "Marca guardada",
+      "deleted": "Marca eliminada",
+      "uploadFailed": "No se pudo subir el logo: {{message}}",
+      "saveFailed": "No se pudo guardar la marca: {{message}}",
+      "deleteFailed": "No se pudo eliminar la marca: {{message}}",
+      "loadFailed": "No se pudieron cargar las marcas: {{message}}"
+    },
+    "actions": {
+      "save": "Guardar",
+      "cancel": "Cancelar"
+    },
+    "widget": {
+      "title": "Marca",
+      "none": "Sin marca",
+      "save": "Guardar",
+      "saved": "Marca del producto guardada",
+      "manage": "Gestionar marcas"
+    },
+    "errors": {
+      "titleRequired": "Escribe un título.",
+      "handle": "Usa solo minúsculas, números y guiones."
+    },
+    "products": {
+      "heading": "Productos",
+      "empty": "No hay productos en la marca.",
+      "noResults": "Ningún producto coincide con la búsqueda.",
+      "search": "Buscar productos",
+      "selected_one": "{{count}} seleccionado",
+      "selected_other": "{{count}} seleccionados",
+      "remove": {
+        "title": "¿Quitar productos?",
+        "confirmation_one": "{{count}} producto se quedará sin marca.",
+        "confirmation_other": "{{count}} productos se quedarán sin marca.",
+        "successToast_one": "{{count}} producto quitado",
+        "successToast_other": "{{count}} productos quitados"
+      },
+      "add": {
+        "successToast_one": "{{count}} producto añadido",
+        "successToast_other": "{{count}} productos añadidos",
+        "disabledTooltip": "Ya está en esta marca",
+        "movesHint": "Un producto solo puede tener una marca: los que tengan otra pasarán a esta."
+      },
+      "columns": {
+        "brand": "Marca"
+      }
+    }
+  }
+}
