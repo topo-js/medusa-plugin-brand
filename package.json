@@ -1,6 +1,6 @@
 {
   "name": "@topo-js/medusa-plugin-brand",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Brands for Medusa 2: CRUD, one brand per product, translatable description, admin and store API.",
   "license": "MIT",
   "author": "TOPO",
